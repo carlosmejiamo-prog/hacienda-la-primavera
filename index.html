@@ -86,8 +86,8 @@ footer{padding:6mm 18mm}
   <p>1.350 hectáreas de lomas, agua y bosque en Puerto Berrío, Antioquia, en el corazón del Magdalena Medio.</p>
   <div class="figs">
    <div><b>1.350 ha</b><span>en un solo globo de tierra</span></div>
-   <div><b>87</b><span>potreros cercados</span></div>
-   <div><b>1.200</b><span>animales de capacidad</span></div>
+   <div><b>110</b><span>potreros cercados</span></div>
+   <div><b>1.500</b><span>animales de capacidad</span></div>
    <div><b>3 ha</b><span>de lago y nacimientos propios</span></div>
   </div>
  </div>
@@ -110,13 +110,13 @@ footer{padding:6mm 18mm}
  <div class="wrap two">
   <div>
    <h2>Una hacienda ganadera lista para producir</h2>
-   <p class="lead">Hoy opera en ganadería doble propósito, con 87 potreros en perfecto estado, carreteables internos y capacidad para 1.200 animales.</p>
+   <p class="lead">Hoy opera en ganadería doble propósito, con 110 potreros en perfecto estado, carreteables internos y capacidad para 1.500 animales.</p>
    <p>El terreno combina lomas suaves de pastoreo con valles y bosques que protegen los nacimientos de agua. Tres matrículas inmobiliarias conforman un solo globo continuo, con levantamiento topográfico y potreros delimitados.</p>
   </div>
   <div>
    <h3>Uso del suelo</h3>
    <div class="bars" id="uso"></div>
-   <p class="cap">Proporciones aproximadas reportadas por el propietario sobre 1.350 ha. Potrero promedio: 15,5 ha.</p>
+   <p class="cap">Proporciones aproximadas reportadas por el propietario sobre 1.350 ha. Potrero promedio: 12,3 ha.</p>
   </div>
  </div>
 </section>
@@ -200,7 +200,7 @@ $('uso').innerHTML=uso.map(([n,p,h,c])=>`<div class="bar"><span>${n}</span><i st
 const dist=[['Puerto Berrío',9.6],['Aeropuerto Morela',12.5],['Cimitarra',61.5],['Yondó',76.5],['Barrancabermeja',85.6],['Medellín',130.5],['Bucaramanga',158.5],['Bogotá',210.5]];
 const mx=Math.max(...dist.map(d=>d[1]));
 $('dist').innerHTML=dist.map(([n,k])=>`<div class="bar"><span>${n}</span><i style="--w:${(k/mx*100).toFixed(1)}%;--c:var(--sun)"></i><b>${Math.round(k)} km</b></div>`).join('');
-const infra=[['Casa principal','5 alcobas y piscina, frente al lago'],['Casa de mayordomo','Independiente de la casa principal'],['2 campamentos','Capacidad para 30 trabajadores'],['Corrales y embarcadero','Con báscula, saladeros y bodega'],['Energía eléctrica','Red y planta eléctrica para la casa'],['Señal celular','Cobertura en el predio'],['87 potreros','Cercas y divisiones en perfecto estado'],['Carreteables internos','Recorrido por toda la finca']];
+const infra=[['Casa principal','5 alcobas y piscina, frente al lago'],['Casa de mayordomo','Independiente de la casa principal'],['2 campamentos','Capacidad para 30 trabajadores'],['Corrales y embarcadero','Con báscula, saladeros y bodega'],['Energía eléctrica','Red y planta eléctrica para la casa'],['Señal celular','Cobertura en el predio'],['110 potreros','Cercas y divisiones en perfecto estado'],['Carreteables internos','Recorrido por toda la finca']];
 $('infra').innerHTML=infra.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
 const obras=[['t1','En operación','Autopista al Río Magdalena 2 y puente Puerto Berrío–Cimitarra','Vía 4G que conecta a Puerto Berrío con el nordeste antioqueño y con Santander sobre un nuevo puente en el Magdalena (ANI).'],['t2','En pavimentación','Vía a Yondó','Se pavimenta desde la estación de gasolina hasta la entrada de la finca y cruza el predio.'],['t1','En operación','Río Magdalena y puerto de Puerto Berrío','La principal arteria fluvial del país, a cerca de 1,5 km del lindero oriental.'],['t1','En operación','Corredor petrolero','Oleoductos de ODC y OCENSA en la región y la refinería de Barrancabermeja a 86 km.'],['t3','Proyectado','Refinería Sebastopol','Proyecto privado anunciado en Puerto Berrío (150.000 barriles diarios); sin fecha de construcción confirmada.']];
 $('obras').innerHTML=obras.map(([c,t,n,d])=>`<div><span class="tag ${c}">${t}</span><div><h3>${n}</h3><p>${d}</p></div></div>`).join('');
