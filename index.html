@@ -1,212 +1,86 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hacienda La Primavera</title>
-<meta name="robots" content="noindex, nofollow">
-<meta property="og:title" content="Hacienda La Primavera · 1.350 ha en Puerto Berrío">
-<meta property="og:description" content="Hacienda ganadera de 1.350 hectáreas en el Magdalena Medio, Antioquia. Video, mapa e información.">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hacienda La Primavera</title><meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Finca ganadera de 1.350 hectáreas en venta en Puerto Berrío, Antioquia. Video, mapa e información.">
+<meta property="og:title" content="Hacienda La Primavera · 1.350 ha en Puerto Berrío"><meta property="og:description" content="Finca ganadera en venta en el Magdalena Medio, Antioquia. Video, mapa e información.">
 <meta property="og:image" content="https://carlosmejiamo-prog.github.io/hacienda-la-primavera/img/aerea-lago.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1813);--ink:light-dark(#14201a,#eef2ec);--soft:light-dark(#55625a,#a9b6ad);--line:light-dark(#dfe5df,#24342b);--green:#17352a;--green2:light-dark(#eef3ee,#15241c);--sun:#e8835a;--lake:light-dark(#2f6f88,#7ab8d0)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:14px}
-h3{font-size:18px;margin:0 0 4px}
-p{margin:0 0 12px;max-width:68ch}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:18px;color:var(--soft)}
-.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:#17352a url(img/aerea-lago.jpg) center 60%/cover}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,14,.15) 30%,rgba(8,20,14,.85))}
-.hero .wrap{position:relative;width:100%;padding:0 max(5vw,16px) clamp(28px,5vw,56px)}
-.hero h1{font-size:clamp(44px,8vw,96px)}
-.hero p{font-size:clamp(17px,2vw,21px);color:#e7efe8;margin:10px 0 26px}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.25);border-top:1px solid rgba(255,255,255,.25)}
-.figs div{background:rgba(8,20,14,.55);padding:14px 16px}
-.figs b{display:block;font-size:clamp(26px,3.2vw,38px);font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
-.figs span{font-size:14px;color:#d5e0d7}
-nav{position:sticky;top:0;z-index:5;background:var(--green);display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
-nav a{flex:none;color:#e3ece5;text-decoration:none;font-size:14px;font-weight:500;padding:14px 12px;min-height:44px}
-nav a:hover,nav a:focus-visible{color:#fff;outline:none;box-shadow:inset 0 -3px var(--sun)}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);align-items:center}
-.bars{display:grid;gap:10px;margin-top:18px}
-.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:15px}
-.bar i{height:12px;border-radius:6px;background:var(--line);display:block;overflow:hidden}
-.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--c,var(--green));border-radius:6px}
-:root .bar i:before{background:var(--c,light-dark(var(--green),#7fb08f))}
-.bar b{text-align:right;font-variant-numeric:tabular-nums}
-.green{background:var(--green);color:#eef3ee}
-.green .lead,.green p{color:#c9d8cd}
-.map{border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.cap{font-size:13px;color:var(--soft);margin-top:8px}
-.green .cap{color:#a9bdb0}
-.list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 32px}
-.list li{padding:14px 0;border-bottom:1px solid var(--line)}
-.list li span{display:block;color:var(--soft);font-size:15px}
-.photo{border-radius:6px;width:100%;object-fit:cover}
-.tall{aspect-ratio:3/4;height:640px;width:auto;max-width:100%;margin-inline:auto}
-.alt{background:var(--green2)}
-.status{display:grid;gap:0}
-.status div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
-.tag{align-self:start;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;text-align:center}
-.t1{background:#cfe8d5;color:#123222}.t2{background:#f6d3c3;color:#5b2410}.t3{background:#2a4a3d;color:#d7e4da;border:1px solid #5d7d6e}
-.status p{margin:2px 0 0;font-size:15px}
-.legal li b{display:block}
-footer{padding:28px max(5vw,16px);font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
-footer p{max-width:none}
-.contact{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:18px}.contact b{display:block;font-size:18px}.contact span{color:var(--soft);font-size:17px;font-variant-numeric:tabular-nums}.wa{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;background:#17352a;color:#fff;font-weight:600;text-decoration:none}.wa:hover,.wa:focus-visible{background:#0f261d;outline:3px solid var(--sun);outline-offset:2px}
-@media print{.wa{display:none}}
-@media(max-width:820px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr) 4.5em}.bar i{grid-column:1/-1;grid-row:2}.status div{grid-template-columns:1fr;gap:6px}.tag{justify-self:start}}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media print{@page{size:A4 landscape;margin:0}:root{color-scheme:light}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}nav,.band.vid{display:none!important}
-.hero{min-height:0;height:210mm}
-.band{min-height:210mm;break-before:page;break-inside:avoid;padding:14mm 18mm;display:flex;align-items:center}.band>.wrap{width:100%}
-#contacto{min-height:0;break-before:auto;padding-block:10mm}#juridico{min-height:0}
-.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12mm}
-.photo{max-height:170mm;object-fit:cover}.tall{width:auto;max-height:175mm;margin:0 auto}.map{width:auto;max-height:172mm;margin:0 auto}
-footer{padding:6mm 18mm}
-.band{min-height:208mm;padding:9mm 18mm}h2{font-size:34px;margin-bottom:8px}.lead{font-size:16px}p{font-size:14px;margin-bottom:8px}
-.list li{padding:7px 0}.status div{padding:9px 0}.bars{gap:7px;margin-top:10px}.map{max-height:162mm}.photo{max-height:160mm}.tall{max-height:168mm}}
-</style>
-</head>
-<body>
+:root{color-scheme:light;--monte:#1b3b2b;--ink:#1d2a22;--soft:#52604f;--claro:#eef2e6;--line:#d3dbc9;--lindero:#f2b632}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 19px/1.5 "Alegreya Sans",Helvetica,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2{font-family:Alegreya,Georgia,serif;font-weight:800;line-height:1.04;margin:0;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(46px,7.4vw,104px)}h2{font-size:clamp(34px,4.6vw,58px);max-width:18ch}
+h3{font-size:21px;line-height:1.25;font-weight:800;margin:0}p{margin:0;max-width:60ch;text-wrap:pretty}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}.s{padding-block:clamp(56px,7.5vw,112px)}.nota{font-size:16px;color:var(--soft)}
+.top{position:sticky;top:0;z-index:9;background:var(--monte);color:#fff}.top .w{display:flex;align-items:center;gap:28px;height:64px}
+.mark{height:36px;width:auto;flex:none}.mark path{fill:none;stroke:var(--lindero);stroke-width:5;stroke-linejoin:round}
+.name{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font:800 22px/1 Alegreya,Georgia,serif;white-space:nowrap}
+.top nav{display:flex;gap:24px;margin-left:auto}.top nav a{color:#dfe8dc;text-decoration:none;font-weight:500;padding:12px 0}.top nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--lindero);text-decoration-thickness:3px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 20px;border-radius:6px;background:var(--lindero);color:#1d2a22;font-weight:800;text-decoration:none;white-space:nowrap}.b:hover{background:#ffc94f}.b.g{padding:14px 30px;font-size:22px}
+a:focus-visible,.pano:focus-visible{outline:3px solid var(--lindero);outline-offset:3px}
+.hero{position:relative;height:max(400px,calc(100svh - 64px - 196px));background:url(img/aerea-lago.jpg) 50% 72%/cover;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,32,22,.78),rgba(13,32,22,.3) 42%,transparent 66%)}
+.hero .w{position:relative;padding-top:clamp(28px,5vw,64px)}.hero p{font-size:clamp(20px,2vw,27px);font-weight:500;margin-top:12px;max-width:none;line-height:1.3}
+.cifras{background:var(--monte);color:#fff}.cifras .w{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;align-items:end;min-height:196px;padding-block:32px}
+.cifras b{display:block;font:800 clamp(36px,4vw,54px)/1 Alegreya,Georgia,serif;font-variant-numeric:lining-nums}.cifras .w>div:first-child b{font-size:clamp(64px,8.4vw,116px);color:var(--lindero);line-height:.86}.cifras span{display:block;margin-top:8px;color:#d6e2d3;line-height:1.25}
+.video{background:var(--monte);padding-bottom:clamp(56px,7vw,104px)}.video video{width:100%;aspect-ratio:16/9;background:#0d2016}.video .nota{color:#b9c9b8;margin-top:14px;max-width:80ch}
+.cab{display:grid;grid-template-columns:1.1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:clamp(28px,4vw,52px)}
+.hato{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;height:min(62vw,600px)}.hato img{width:100%;height:100%;object-fit:cover}.hato img+img{object-position:58% 50%}
+.suelo{margin-top:36px}.suelo>div{display:grid;grid-template-columns:60fr 40fr;gap:4px}.suelo i{height:22px;background:#77a043}.suelo i+i{background:var(--monte)}.suelo p{margin-top:10px;line-height:1.25}.suelo b{font-size:23px;font-weight:800}
+.pan{background:var(--claro);padding-top:clamp(56px,7vw,104px)}.pano{overflow-x:auto;overscroll-behavior-x:contain;cursor:grab;scrollbar-color:var(--lindero) #d9e0cf}.pano:active{cursor:grabbing}
+.tira{position:relative;height:min(70vh,640px);aspect-ratio:8180/694}.tira img{height:100%;width:100%;max-width:none;pointer-events:none;user-select:none}
+.tira span{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-100%);color:#fff;font-weight:800;font-size:21px;white-space:nowrap;padding-bottom:40px;text-shadow:0 1px 5px #0d2016,0 0 14px #0d2016}.tira span:after{content:"";position:absolute;left:50%;bottom:4px;height:32px;width:2px;background:var(--lindero)}
+.pan .nota{padding-block:16px 40px}
+.mapa{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,4.5vw,72px);align-items:start}.mapa figure{margin:0}.mapa h2+p{margin-top:18px}
+table{width:100%;border-collapse:collapse;margin-top:28px}td,th{padding:11px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}td{text-align:right;font-weight:800;font-variant-numeric:tabular-nums lining-nums;white-space:nowrap}caption{text-align:left;font-weight:800;font-size:21px;padding-bottom:6px}
+.casa{background:var(--claro)}.casa img{width:100%;aspect-ratio:21/10;object-fit:cover;object-position:50% 100%}
+.ficha{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 56px;margin-top:36px}.ficha ul{list-style:none;margin:10px 0 0;padding:0}.ficha li{padding:9px 0;border-top:1px solid #cbd5bf;line-height:1.35}
+.agua{position:relative;color:#fff;background:#24332f url(img/lago-atardecer.jpg) 50% 60%/cover;min-height:min(86vh,800px);display:flex;align-items:flex-end}.agua:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,24,20,.86),rgba(12,24,20,.25) 55%,transparent 75%)}.agua .w{position:relative;padding-block:56px}.agua p{margin-top:14px;font-size:21px}
+.obras{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 56px}.obras>div>p:first-child{font-weight:800;padding-bottom:10px;border-bottom:4px solid var(--c);margin-bottom:18px}.obras h3{margin-top:18px}.obras h3+p{color:var(--soft);line-height:1.4;margin-top:4px}
+.leg{background:var(--claro)}.leg dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:0 32px}.leg dt,.leg dd{margin:0;padding:14px 0;border-top:1px solid #cbd5bf}.leg dt{font-weight:800}.leg .cab{align-items:start;margin-block:0}.leg h2+p{margin-top:18px}
+.fin{background:var(--monte);color:#fff}.fin .w{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}.fin p{margin-top:16px;color:#d6e2d3;font-size:21px}.fin .mark{height:clamp(150px,20vw,260px)}.fin .mark path{stroke-width:2}.acc{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:30px}.acc a:not(.b){color:#fff;font-weight:700;text-underline-offset:5px}
+footer{padding:26px 0;font-size:15px;color:var(--soft)}footer p{max-width:110ch}
+@media(max-width:900px){.top nav{display:none}.top .b{margin-left:auto}.cab,.mapa,.ficha,.obras{grid-template-columns:1fr}.cab{gap:16px}}
+@media(max-width:600px){body{font-size:18px}.top .w{height:58px;gap:12px}.name{font-size:19px;gap:9px}.mark{height:30px}.top .b{padding:6px 14px;min-height:44px}
+.hero{height:max(330px,calc(100svh - 58px - 300px));background-position:42% 100%}.hero .w{padding-top:24px}.cifras .w{grid-template-columns:repeat(3,auto);gap:20px 16px;padding-block:26px;min-height:300px;align-content:space-evenly;justify-content:space-between}.cifras .w>div:first-child{grid-column:1/-1}.cifras .w>div:first-child b{font-size:84px}.cifras span{font-size:16px}
+.hato{grid-template-columns:1fr;height:auto}.hato img{aspect-ratio:5/4}.tira{height:56vh}.casa img{aspect-ratio:4/3}.leg dl{grid-template-columns:1fr}.leg dd{border:0;padding-top:0}.leg dt{padding-bottom:2px}.fin .w{grid-template-columns:1fr}.fin .mark{display:none}.b.g{width:100%}}
+</style></head><body>
+<header class="top"><div class="w"><a class="name" href="#"><svg class="mark" viewBox="-4 -4 98 108" aria-hidden="true"><path d="M14.2 73.8L13.6 83.7L23.7 90.4L25.7 88.8L29.1 94.7L31.5 95.5L32.7 97.4L40.3 98.0L40.9 100.0L43.7 99.5L46.6 94.3L45.8 92.4L46.6 90.0L44.8 88.8L44.7 85.2L59.9 75.0L66.1 74.0L58.8 31.8L64.6 26.9L69.2 29.5L74.1 30.4L81.6 27.5L88.4 21.2L89.6 17.0L88.1 14.2L79.4 6.1L67.7 7.2L64.2 5.8L56.3 11.0L50.7 7.0L45.3 6.8L41.2 4.8L39.3 7.2L35.4 6.0L31.5 2.0L28.8 1.4L28.5 32.5L26.1 41.1L21.1 49.7L17.6 60.7L13.4 68.1L14.2 73.8ZM2.8 27.1L0.9 28.4L0.0 31.5L15.3 48.5L17.4 49.3L21.7 48.1L26.0 41.0L28.5 31.0L28.0 2.0L24.1 0.0L19.0 2.0L15.5 1.1L13.4 5.8L10.7 8.1L11.4 9.3L8.0 16.8L6.0 25.2L2.8 27.1Z"/></svg> Hacienda La Primavera</a><nav aria-label="Secciones"><a href="#ganado">Ganadería</a><a href="#ubicacion">Ubicación</a><a href="#casa">Casa e instalaciones</a><a href="#juridico">Situación jurídica</a></nav><a class="b" href="https://wa.me/573104141635?text=Hola%20Carlos%2C%20me%20interesa%20la%20Hacienda%20La%20Primavera.">WhatsApp</a></div></header>
+<main>
+<section class="hero"><div class="w"><h1>Hacienda La&nbsp;Primavera</h1><p>Finca ganadera en venta. Puerto&nbsp;Berrío, Antioquia.</p></div></section>
+<section class="cifras"><div class="w"><div><b>1.350 ha</b><span>de lomas, agua y bosque</span></div><div><b>1.500</b><span>animales de capacidad</span></div><div><b>110</b><span>potreros cercados</span></div><div><b>4,6 km</b><span>sobre la vía a Yondó</span></div></div></section>
+<section class="video" id="video"><div class="w"><video controls playsinline preload="none" poster="img/video-portada.jpg" src="video-primavera.mp4"></video><p class="nota">Recorrido de 1:38 con tomas reales de dron. Algunas tomas de la casa y el lago son animaciones con inteligencia artificial hechas a partir de fotos reales.</p></div></section>
 
-<header class="hero">
- <div class="wrap">
-  <h1>Hacienda La Primavera</h1>
-  <p>1.350 hectáreas de lomas, agua y bosque en Puerto Berrío, Antioquia, en el corazón del Magdalena Medio.</p>
-  <div class="figs">
-   <div><b>1.350 ha</b><span>en un solo globo de tierra</span></div>
-   <div><b>110</b><span>potreros cercados</span></div>
-   <div><b>1.500</b><span>animales de capacidad</span></div>
-   <div><b>3 ha</b><span>de lago y nacimientos propios</span></div>
-  </div>
- </div>
-</header>
+<section class="s" id="ganado"><div class="w"><div class="cab"><h2>Pasto y agua para 1.500 animales</h2><p>La finca opera hoy en doble propósito. Los 110 potreros tienen cercas y divisiones en perfecto estado, y los carreteables internos permiten recorrerla toda.</p></div>
+<div class="hato"><img src="img/ganado-hato.jpg" alt="Hato de ganado cebú y mestizo sobre una loma verde"><img src="img/ganado-cebu.jpg" alt="Primer plano de un cebú blanco con lomas verdes al fondo"></div>
+<div class="suelo"><div><i></i><i></i><p><b>60 % pastos</b><br>cerca de 810 ha</p><p><b>40 % bosque y humedales</b><br>cerca de 540 ha</p></div></div></div></section>
 
-<nav aria-label="Secciones">
- <a href="#video">Video</a><a href="#finca">La finca</a><a href="#ubicacion">Ubicación</a><a href="#infraestructura">Infraestructura</a><a href="#agua">Agua y paisaje</a><a href="#entorno">Entorno</a><a href="#juridico">Situación jurídica</a><a href="#contacto">Contacto</a>
-</nav>
+<section class="pan" id="vista"><div class="w cab"><h2>La finca desde el aire</h2><p>Arrastre la imagen hacia los lados. Es un giro real de dron, tomado dentro de la finca: del cerro y las lagunas hasta el río Magdalena.</p></div>
+<div class="pano" tabindex="0" role="region" aria-label="Panorámica de la finca, se desplaza hacia los lados"><div class="tira"><img src="img/panoramica.jpg" alt="Panorámica aérea con lomas, potreros, bosque, lagunas y el río Magdalena en el horizonte"><span style="--x:52.5%;--y:47%">Río Magdalena</span><span style="--x:94.2%;--y:62%">Lago</span><span style="--x:97%;--y:44%">Cerro</span></div></div>
+<div class="w"><p class="nota">El paisaje visible va más allá de los linderos del predio.</p></div></section>
 
-<section class="band green vid" id="video">
- <div class="wrap">
-  <video controls playsinline preload="metadata" poster="img/video-poster.jpg" width="1280" height="720" style="width:100%;height:auto;border-radius:6px;background:#0b1510;display:block">
-   <source src="video-primavera.mp4" type="video/mp4">
-  </video>
-  <p class="cap">Recorrido de 1 minuto 38 segundos con videos reales de dron y de la finca. Mapas 3D hechos con el relieve Copernicus DEM y la imagen Sentinel-2 (junio de 2024); algunas tomas de la casa y el lago son animaciones con inteligencia artificial a partir de fotografías aéreas reales.</p>
- </div>
-</section>
+<section class="s" id="ubicacion"><div class="w mapa"><figure><picture><source media="(max-width:600px)" srcset="img/mapa-celular.jpg"><img loading="lazy" src="img/mapa.jpg" alt="Mapa: la finca, la vía a Yondó entre sus dos bloques, la troncal, Puerto Berrío y el río Magdalena"></picture></figure>
+<div><h2>La vía a Yondó pasa por la mitad de la finca</h2><p>Son 4,6 km de vía entre los dos bloques, hoy en pavimentación. Desde la salida sur hay 6,5 km hasta la troncal que cruza el Magdalena por el puente.</p>
+<table><caption>Por carretera, desde la salida sur</caption><tr><th>Puerto Berrío</th><td>17 km</td></tr><tr><th>Cimitarra</th><td>90 km</td></tr><tr><th>Barrancabermeja</th><td>143 km</td></tr><tr><th>Medellín, unas 3 h 30 min</th><td>171 km</td></tr><tr><th>Bucaramanga</th><td>227 km</td></tr><tr><th>Bogotá</th><td>372 km</td></tr></table></div></div></section>
 
-<section class="band" id="finca">
- <div class="wrap two">
-  <div>
-   <h2>Una hacienda ganadera lista para producir</h2>
-   <p class="lead">Hoy opera en ganadería doble propósito, con 110 potreros en perfecto estado, carreteables internos y capacidad para 1.500 animales.</p>
-   <p>El terreno combina lomas suaves de pastoreo con valles y bosques que protegen los nacimientos de agua. Tres matrículas inmobiliarias conforman un solo globo continuo, con levantamiento topográfico y potreros delimitados.</p>
-  </div>
-  <div>
-   <h3>Uso del suelo</h3>
-   <div class="bars" id="uso"></div>
-   <p class="cap">Proporciones aproximadas reportadas por el propietario sobre 1.350 ha. Potrero promedio: 12,3 ha.</p>
-  </div>
- </div>
-</section>
+<section class="casa s" id="casa"><div class="w"><img loading="lazy" src="img/casa-piscina.jpg" alt="Casa principal con piscina y kioscos de palma frente al lago"><div class="cab" style="margin:40px 0 0"><h2>Casa frente al lago y todo para trabajar</h2></div>
+<div class="ficha"><div><h3>Vivienda</h3><ul><li>Casa principal de 5 alcobas con piscina</li><li>Casa de mayordomo</li><li>2 campamentos para 30 trabajadores</li></ul></div><div><h3>Ganado</h3><ul><li>Corrales y embarcadero</li><li>Báscula y saladeros</li><li>Bodega</li></ul></div><div><h3>Servicios</h3><ul><li>Energía eléctrica y planta para la casa</li><li>Agua de nacimientos propios</li><li>Señal celular</li></ul></div></div></div></section>
 
-<section class="band green" id="ubicacion">
- <div class="wrap two">
-  <div>
-   <h2>A 10 km de Puerto Berrío, sobre la vía a Yondó</h2>
-   <p class="lead">El acceso es por la vía a Yondó, que hoy se está pavimentando desde la estación de gasolina hasta la entrada de la finca y atraviesa el predio.</p>
-   <p>La vía a Yondó recorre 4,6 km por la finca, entre sus dos bloques, y sigue 6,5 km hasta la troncal que cruza el Magdalena por el puente de Puerto Berrío. El río corre a cerca de 1,5 km del lindero oriental. Medellín está a unas 3 horas y media por carretera.</p>
-   <h3 style="margin-top:22px">Distancias en línea recta desde el centro del predio</h3>
-   <div class="bars" id="dist"></div>
-  </div>
-  <figure style="margin:0">
-   <img class="map" src="img/ubicacion-mapa.jpg" alt="Mapa ilustrado: Hacienda La Primavera en verde con lindero dorado, la vía a Yondó en pavimentación recorriendo 4,6 km entre sus dos bloques, 6,5 km hasta la troncal, el río Magdalena y Puerto Berrío" width="2400" height="2352">
-   <figcaption class="cap">Ilustración propia. Lindero del plano topográfico (escala 1:9.000); vía, río y casco urbano según OpenStreetMap; relieve Copernicus DEM. La vía a Yondó recorre 4,6 km por la finca, entre sus dos bloques.</figcaption>
-  </figure>
- </div>
-</section>
+<section class="agua"><div class="w"><h2>Agua propia todo el año</h2><p>Un lago de 3 hectáreas, represas en los potreros y nacimientos permanentes. Las quebradas La Toma, Agua Bonita, El Mirador y El Swan recorren el predio.</p></div></section>
 
-<section class="band" id="infraestructura">
- <div class="wrap two">
-  <img class="photo" src="img/casa-piscina.jpg" alt="Casa principal con techos verdes, piscina y kioscos de palma junto al lago" width="1600" height="1200">
-  <div>
-   <h2>Casa principal, campamentos y todo para el ganado</h2>
-   <ul class="list" id="infra"></ul>
-  </div>
- </div>
-</section>
+<section class="s"><div class="w"><div class="cab"><h2>Lo que pasa alrededor</h2><p>Puerto Berrío une el río Magdalena con las vías de Antioquia, Santander y la Costa.</p></div>
+<div class="obras"><div style="--c:#77a043"><p>En operación</p><h3>Autopista al Río Magdalena 2</h3><p>Con el puente entre Puerto Berrío y Cimitarra.</p><h3>Río Magdalena</h3><p>A cerca de 1,5 km del lindero oriental.</p></div><div style="--c:var(--lindero)"><p>En obra</p><h3>Vía a Yondó</h3><p>Pavimentación desde la estación de gasolina hasta la entrada de la finca.</p></div><div style="--c:#b7c0ad"><p>Anunciado</p><h3>Refinería Sebastopol</h3><p>Proyecto privado en Puerto Berrío, sin fecha de construcción confirmada.</p></div></div></div></section>
 
-<section class="band alt" id="agua">
- <div class="wrap two">
-  <div>
-   <h2>Agua propia todo el año</h2>
-   <p class="lead">Un lago de 3 hectáreas frente a la casa, represas en los potreros y nacimientos permanentes que abastecen la finca sin depender de terceros.</p>
-   <p>Las quebradas La Toma, Agua Bonita, El Mirador y El Swan recorren el predio. Los bosques nativos, cerca del 40 % del área junto con praderas y rastrojos, cuidan esos nacimientos y le dan al paisaje su valor escénico.</p>
-  </div>
-  <img class="photo tall" src="img/atardecer-lago.jpg" alt="Atardecer sobre el lago de la finca con lomas y cerros al fondo" width="619" height="1100">
- </div>
-</section>
+<section class="leg s" id="juridico"><div class="w cab"><div><h2>Se entrega libre de gravámenes</h2><p>Las hipotecas vigentes se cancelan con la firma de la promesa de compraventa.</p></div>
+<dl><dt>Matrículas</dt><dd>019-2062, 019-11366 y 019-3186</dd><dt>Área</dt><dd>1.350 ha según plano topográfico; 1.360 ha en registro</dd><dt>Servidumbre</dt><dd>Oleoducto, en una franja delimitada</dd><dt>Procesos</dt><dd>Sin litigios reportados por el propietario</dd></dl></div></section>
 
-<section class="band green" id="entorno">
- <div class="wrap">
-  <h2>Un entorno que se está conectando</h2>
-  <p class="lead">Puerto Berrío es el cruce del río Magdalena con las vías que unen Antioquia, Santander y la Costa.</p>
-  <div class="status" id="obras"></div>
- </div>
-</section>
-
-<section class="band" id="juridico">
- <div class="wrap two">
-  <div>
-   <h2>Se entrega libre de gravámenes</h2>
-   <p class="lead">Las hipotecas vigentes se cancelan con la firma de la promesa de compraventa y la finca se escritura libre de todo gravamen.</p>
-   <p class="cap">El área registral de las tres matrículas suma 1.360 ha; la cifra de 1.350 ha corresponde al plano topográfico.</p>
-  </div>
-  <ul class="list legal" id="legal"></ul>
- </div>
-</section>
-
-<section class="band alt" id="contacto">
- <div class="wrap">
-  <h2>Información y visitas</h2>
-  <p class="lead">Carlos Mejía atiende a compradores interesados y coordina visitas a la finca. La venta incluye el terreno y toda su infraestructura; el ganado se negocia aparte. Forma de pago: contado o a plazos acordados.</p>
-  <div class="contact">
-   <a class="wa" href="https://wa.me/573104141635?text=Hola%20Carlos%2C%20me%20interesa%20la%20Hacienda%20La%20Primavera." target="_blank" rel="noopener">Escribir por WhatsApp</a>
-   <div><b>Carlos Mejía</b><span>WhatsApp +57 310 414 1635</span></div>
-  </div>
- </div>
-</section>
-
-<footer>
- <p>Fuentes: plano topográfico Hacienda La Primavera (2013), certificados de tradición, información del propietario, Agencia Nacional de Infraestructura, Copernicus (Sentinel-2 y DEM) y © colaboradores de OpenStreetMap. Distancias en línea recta. Documento informativo: las cifras se confirman en la debida diligencia.</p>
-</footer>
-
+<section class="fin s" id="contacto"><div class="w"><div><h2>Venga a conocerla</h2><p>Carlos Mejía coordina las visitas. La venta incluye el terreno y toda su infraestructura; el ganado se negocia aparte. Pago de contado o a plazos acordados.</p><div class="acc"><a class="b g" href="https://wa.me/573104141635?text=Hola%20Carlos%2C%20me%20interesa%20la%20Hacienda%20La%20Primavera.">Escribir por WhatsApp</a><a href="tel:+573104141635">+57 310 414 1635</a><a href="hacienda-la-primavera.pdf">Descargar PDF</a></div></div><svg class="mark" viewBox="-4 -4 98 108" aria-hidden="true"><path d="M14.2 73.8L13.6 83.7L23.7 90.4L25.7 88.8L29.1 94.7L31.5 95.5L32.7 97.4L40.3 98.0L40.9 100.0L43.7 99.5L46.6 94.3L45.8 92.4L46.6 90.0L44.8 88.8L44.7 85.2L59.9 75.0L66.1 74.0L58.8 31.8L64.6 26.9L69.2 29.5L74.1 30.4L81.6 27.5L88.4 21.2L89.6 17.0L88.1 14.2L79.4 6.1L67.7 7.2L64.2 5.8L56.3 11.0L50.7 7.0L45.3 6.8L41.2 4.8L39.3 7.2L35.4 6.0L31.5 2.0L28.8 1.4L28.5 32.5L26.1 41.1L21.1 49.7L17.6 60.7L13.4 68.1L14.2 73.8ZM2.8 27.1L0.9 28.4L0.0 31.5L15.3 48.5L17.4 49.3L21.7 48.1L26.0 41.0L28.5 31.0L28.0 2.0L24.1 0.0L19.0 2.0L15.5 1.1L13.4 5.8L10.7 8.1L11.4 9.3L8.0 16.8L6.0 25.2L2.8 27.1Z"/></svg></div></section>
+</main>
+<footer><div class="w"><p>Fuentes: plano topográfico (2013), certificados de tradición, información del propietario, ANI, Copernicus (Sentinel-2 y DEM) y © colaboradores de OpenStreetMap. Distancias por carretera calculadas con OpenStreetMap. Fotos de ganado: Gabriel Porras y Vinícius Costa (Unsplash). Las cifras se confirman en la debida diligencia.</p></div></footer>
 <script>
-{
-const $=id=>document.getElementById(id);
-const uso=[['Pastos',60,'≈ 810 ha','var(--sun)'],['Bosque, praderas y rastrojo',40,'≈ 540 ha','']];
-$('uso').innerHTML=uso.map(([n,p,h,c])=>`<div class="bar"><span>${n}</span><i style="--w:${p}%;${c?'--c:'+c:''}"></i><b>${p} %</b></div><div class="cap" style="margin:-6px 0 0">${h}</div>`).join('');
-const dist=[['Puerto Berrío',9.6],['Aeropuerto Morela',12.5],['Cimitarra',61.5],['Yondó',76.5],['Barrancabermeja',85.6],['Medellín',130.5],['Bucaramanga',158.5],['Bogotá',210.5]];
-const mx=Math.max(...dist.map(d=>d[1]));
-$('dist').innerHTML=dist.map(([n,k])=>`<div class="bar"><span>${n}</span><i style="--w:${(k/mx*100).toFixed(1)}%;--c:var(--sun)"></i><b>${Math.round(k)} km</b></div>`).join('');
-const infra=[['Casa principal','5 alcobas y piscina, frente al lago'],['Casa de mayordomo','Independiente de la casa principal'],['2 campamentos','Capacidad para 30 trabajadores'],['Corrales y embarcadero','Con báscula, saladeros y bodega'],['Energía eléctrica','Red y planta eléctrica para la casa'],['Señal celular','Cobertura en el predio'],['110 potreros','Cercas y divisiones en perfecto estado'],['Carreteables internos','Recorrido por toda la finca']];
-$('infra').innerHTML=infra.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
-const obras=[['t1','En operación','Autopista al Río Magdalena 2 y puente Puerto Berrío–Cimitarra','Vía 4G que conecta a Puerto Berrío con el nordeste antioqueño y con Santander sobre un nuevo puente en el Magdalena (ANI).'],['t2','En pavimentación','Vía a Yondó','Se pavimenta desde la estación de gasolina hasta la entrada de la finca y cruza el predio.'],['t1','En operación','Río Magdalena y puerto de Puerto Berrío','La principal arteria fluvial del país, a cerca de 1,5 km del lindero oriental.'],['t1','En operación','Corredor petrolero','Oleoductos de ODC y OCENSA en la región y la refinería de Barrancabermeja a 86 km.'],['t3','Proyectado','Refinería Sebastopol','Proyecto privado anunciado en Puerto Berrío (150.000 barriles diarios); sin fecha de construcción confirmada.']];
-$('obras').innerHTML=obras.map(([c,t,n,d])=>`<div><span class="tag ${c}">${t}</span><div><h3>${n}</h3><p>${d}</p></div></div>`).join('');
-const legal=[['Tres matrículas, un solo globo','019-2062, 019-11366 y 019-3186, Oficina de Registro de Puerto Berrío'],['Levantamiento georreferenciado','Actas de colindancia con la Agencia Nacional de Tierras (2026)'],['Servidumbre de oleoducto','Franja pequeña y delimitada dentro del predio'],['Sin procesos pendientes','Sin litigios ni restricciones ambientales reportadas']];
-$('legal').innerHTML=legal.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
-}
-</script>
-</body>
-</html>
+{const p=document.querySelector('.pano');const ini=()=>{p.scrollLeft=p.scrollWidth*.525-p.clientWidth/2};const im=p.querySelector('img');im.complete?ini():im.addEventListener('load',ini);addEventListener('load',()=>requestAnimationFrame(ini));
+let x=null,s=0;p.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;x=e.clientX;s=p.scrollLeft;p.setPointerCapture(e.pointerId)});p.addEventListener('pointermove',e=>{if(x!==null)p.scrollLeft=s-(e.clientX-x)});for(const n of ['pointerup','pointercancel'])p.addEventListener(n,()=>x=null)}
+</script></body></html>
